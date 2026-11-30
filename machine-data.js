@@ -1,14 +1,14 @@
 window.KR_DATA = {
   "schema": "kibble-rumble.public/1",
-  "published_on": "2026-11-29",
+  "published_on": "2026-11-30",
   "result_rule": "v10.4-household",
-  "latest": "2026-11-29",
+  "latest": "2026-11-30",
   "featured": "2026-09-27",
   "featured_deck": {
     "latest": [
+      "2026-11-30",
       "2026-11-29",
-      "2026-11-28",
-      "2026-11-27"
+      "2026-11-28"
     ],
     "classics": [
       "2026-10-12",
@@ -25,9 +25,9 @@ window.KR_DATA = {
       "2026-10-12"
     ],
     "all": [
+      "2026-11-30",
       "2026-11-29",
       "2026-11-28",
-      "2026-11-27",
       "2026-10-12",
       "2026-09-27",
       "2026-09-25",
@@ -37,9 +37,9 @@ window.KR_DATA = {
   },
   "showcase": {
     "latest": [
+      "2026-11-30",
       "2026-11-29",
-      "2026-11-28",
-      "2026-11-27"
+      "2026-11-28"
     ],
     "classics": [
       "2026-10-12",
@@ -56,9 +56,9 @@ window.KR_DATA = {
       "2026-10-12"
     ],
     "all": [
+      "2026-11-30",
       "2026-11-29",
       "2026-11-28",
-      "2026-11-27",
       "2026-10-12",
       "2026-09-27",
       "2026-09-25",
@@ -703,6 +703,46 @@ window.KR_DATA = {
   },
   "matches": [
     {
+      "match_id": "2026-11-30",
+      "date": "2026-11-30",
+      "label": "MON 30 NOV 2026",
+      "dow": "MON",
+      "duration_s": 293,
+      "duration_str": "04:53",
+      "result": "DAN_WIN",
+      "winner": "dan",
+      "basis": "DEFENDED",
+      "rule": "SANBO NEVER ENTERED DAN'S BOWL AND DAN CLEARED HIS BREAKFAST.",
+      "bonus": {
+        "kind": "DAN RAID",
+        "label": "DAN RAIDED SANBO",
+        "camera": "LOGITECH"
+      },
+      "stewards": "REVIEW",
+      "stewards_detail": "ATTRIBUTION CONTESTED",
+      "kibble": {
+        "start": 48,
+        "end": 0,
+        "consumed": 48,
+        "dan": 44,
+        "sanbo": 4
+      },
+      "meal_finished": true,
+      "replay": {
+        "status": "retained",
+        "src": "media/2026-11-30-351f9371-v3.mp4",
+        "sha256": "02f9393fc5d5f9083ab6258d3bfea50437d1f23a9c50677ebf73ee3fe57adefb",
+        "bytes": 5030358,
+        "duration_s": 73.2,
+        "speed": 4
+      },
+      "featured_deck": true,
+      "featured_role": "latest",
+      "showcase": true,
+      "showcase_label": "LATEST",
+      "memories_count": 2
+    },
+    {
       "match_id": "2026-11-29",
       "date": "2026-11-29",
       "label": "SUN 29 NOV 2026",
@@ -797,17 +837,17 @@ window.KR_DATA = {
       },
       "meal_finished": true,
       "replay": {
-        "status": "retained",
+        "status": "aged",
         "src": "media/2026-11-27-6b8e196a-v3.mp4",
         "sha256": "367594e2eda2c62f29e647ecfb79c92d1f82b043e625a156020c28de10eada5f",
         "bytes": 6736494,
         "duration_s": 78.2,
         "speed": 4
       },
-      "featured_deck": true,
-      "featured_role": "latest",
-      "showcase": true,
-      "showcase_label": "LATEST",
+      "featured_deck": false,
+      "featured_role": null,
+      "showcase": false,
+      "showcase_label": null,
       "memories_count": 2
     },
     {
@@ -1715,38 +1755,6 @@ window.KR_DATA = {
       "memories_count": 0
     },
     {
-      "match_id": "2026-10-30",
-      "date": "2026-10-30",
-      "label": "FRI 30 OCT 2026",
-      "dow": "FRI",
-      "duration_s": 332,
-      "duration_str": "05:32",
-      "result": "DAN_WIN",
-      "winner": "dan",
-      "basis": "DEFENDED",
-      "rule": "SANBO NEVER ENTERED DAN'S BOWL AND DAN CLEARED HIS BREAKFAST.",
-      "bonus": null,
-      "stewards": "CLEAN",
-      "stewards_detail": "CLEAN MATCH",
-      "kibble": {
-        "start": 46,
-        "end": 0,
-        "consumed": 46,
-        "dan": 46,
-        "sanbo": 0
-      },
-      "meal_finished": true,
-      "replay": {
-        "status": "withheld",
-        "withheld_reason": "SAFETY_CLEARANCE_ABSENT: No affirmative person-safety clearance record in report metadata"
-      },
-      "featured_deck": false,
-      "featured_role": null,
-      "showcase": false,
-      "showcase_label": null,
-      "memories_count": 0
-    },
-    {
       "match_id": "2026-10-12",
       "date": "2026-10-12",
       "label": "MON 12 OCT 2026",
@@ -1900,6 +1908,240 @@ window.KR_DATA = {
     }
   ],
   "days": [
+    {
+      "schema": "kibble-rumble.public/1",
+      "match_id": "2026-11-30",
+      "date": "2026-11-30",
+      "label": "MON 30 NOV 2026",
+      "dow": "MON",
+      "short": "30\u00b711",
+      "duration_s": 293,
+      "duration_str": "04:53",
+      "result": "DAN_WIN",
+      "winner": "dan",
+      "basis": "DEFENDED",
+      "rule": "SANBO NEVER ENTERED DAN'S BOWL AND DAN CLEARED HIS BREAKFAST.",
+      "bonus": {
+        "kind": "DAN RAID",
+        "label": "DAN RAIDED SANBO",
+        "camera": "LOGITECH"
+      },
+      "stewards": "REVIEW",
+      "stewards_detail": "ATTRIBUTION CONTESTED",
+      "stewards_result": {
+        "label": "STEWARDS REVIEW",
+        "tone": "amber",
+        "sub": "ATTRIBUTION CONTESTED"
+      },
+      "meal_finished": true,
+      "kibble": {
+        "start": 48,
+        "end": 0,
+        "consumed": 48,
+        "dan": 44,
+        "sanbo": 4
+      },
+      "dan": {
+        "kibble": 44,
+        "bowl_s": 229.60000000000002
+      },
+      "sanbo": {
+        "kibble": 4,
+        "bowl_s": 22.68,
+        "own_ate": false,
+        "own_line": "Sanbo own feeder"
+      },
+      "conflict": true,
+      "theft": "Not confirmed",
+      "tapo_status": "Finished",
+      "logitech_status": "Finished likely",
+      "sessions": [],
+      "window": {
+        "start": "00:00",
+        "end": "04:53",
+        "t0": 0,
+        "t1": 293,
+        "duration": "04:53"
+      },
+      "timeline": {
+        "t0": 0,
+        "t1": 293.0
+      },
+      "events": [
+        {
+          "t": 0,
+          "t_s": 0,
+          "time": "T+00:00",
+          "rel_time": "T+00:00",
+          "type": "food_dispensed",
+          "camera": "TAPO",
+          "cat": "none",
+          "confidence": 1.0,
+          "feeder": "Dan feeder",
+          "notes": "Food dispensed (~48 kibble)"
+        },
+        {
+          "t": 0,
+          "t_s": 0,
+          "time": "T+00:00",
+          "rel_time": "T+00:00",
+          "type": "cat_arrival",
+          "camera": "TAPO",
+          "cat": "Sanbo",
+          "confidence": 0.95,
+          "feeder": "Dan feeder",
+          "notes": "Sanbo arrived at Dan feeder"
+        },
+        {
+          "t": 51,
+          "t_s": 51,
+          "time": "T+00:51",
+          "rel_time": "T+00:51",
+          "type": "cat_arrival",
+          "camera": "LOGITECH",
+          "cat": "Dan",
+          "confidence": 0.7,
+          "feeder": "Sanbo feeder",
+          "notes": "Dan arrived at Sanbo feeder"
+        },
+        {
+          "t": 240,
+          "t_s": 240,
+          "time": "T+04:00",
+          "rel_time": "T+04:00",
+          "type": "meal_finish",
+          "camera": "TAPO",
+          "cat": "Sanbo",
+          "confidence": 1.0,
+          "feeder": "Dan feeder",
+          "notes": "Dan feeder meal finished"
+        },
+        {
+          "t": 250,
+          "t_s": 250,
+          "time": "T+04:10",
+          "rel_time": "T+04:10",
+          "type": "feeder_departure",
+          "camera": "LOGITECH",
+          "cat": "Dan",
+          "confidence": 0.7,
+          "feeder": "Sanbo feeder",
+          "notes": "Dan departed Sanbo feeder"
+        },
+        {
+          "t": 286,
+          "t_s": 286,
+          "time": "T+04:46",
+          "rel_time": "T+04:46",
+          "type": "cat_arrival",
+          "camera": "LOGITECH",
+          "cat": "Sanbo",
+          "confidence": 0.7,
+          "feeder": "Sanbo feeder",
+          "notes": "Sanbo arrived at Sanbo feeder"
+        },
+        {
+          "t": 293,
+          "t_s": 293,
+          "time": "T+04:53",
+          "rel_time": "T+04:53",
+          "type": "feeder_departure",
+          "camera": "LOGITECH",
+          "cat": "Sanbo",
+          "confidence": 0.7,
+          "feeder": "Sanbo feeder",
+          "notes": "Sanbo departed Sanbo feeder"
+        }
+      ],
+      "facts": {
+        "takeover_by_sanbo": false,
+        "takeover_by_dan": true,
+        "sanbo_ate_at_dan_feeder": true,
+        "dan_bowl_cleared": true,
+        "attribution_contested": true,
+        "theft_confirmed": false,
+        "event_log": true,
+        "sanbo_never_at_dan_feeder": true
+      },
+      "memories": [
+        {
+          "n": 1,
+          "kind": "dispensed",
+          "label": "KIBBLE DROP",
+          "title": "KIBBLE DROP",
+          "rel_time": "T+00:00",
+          "event_time": "T+00:00",
+          "t": 0,
+          "t_s": 0,
+          "cat": "none",
+          "feeder": "Dan feeder",
+          "src": "media/2026-11-30-memories-1-v3.jpg",
+          "event_type": "food_dispensed"
+        },
+        {
+          "n": 2,
+          "kind": "counter_raid",
+          "label": "DAN COUNTER RAID",
+          "title": "DAN COUNTER RAID",
+          "rel_time": "T+00:51",
+          "event_time": "T+00:51",
+          "t": 51,
+          "t_s": 51,
+          "cat": "Dan",
+          "feeder": "Sanbo feeder",
+          "src": "media/2026-11-30-memories-2-v3.jpg",
+          "event_type": "cat_arrival"
+        }
+      ],
+      "stills": [
+        {
+          "n": 1,
+          "kind": "dispensed",
+          "title": "KIBBLE DROP",
+          "src": "media/2026-11-30-memories-1-v3.jpg",
+          "event_type": "food_dispensed",
+          "event_time": "T+00:00",
+          "t": 0,
+          "cat": "none",
+          "feeder": "Dan feeder"
+        },
+        {
+          "n": 2,
+          "kind": "counter_raid",
+          "title": "DAN COUNTER RAID",
+          "src": "media/2026-11-30-memories-2-v3.jpg",
+          "event_type": "cat_arrival",
+          "event_time": "T+00:51",
+          "t": 51,
+          "cat": "Dan",
+          "feeder": "Sanbo feeder"
+        }
+      ],
+      "video": {
+        "src": "media/2026-11-30-351f9371-v3.mp4",
+        "speed": 4,
+        "clock_t0": 0,
+        "layout": {
+          "tapo_y": 34,
+          "bar_y": 439,
+          "bar_h": 42,
+          "logi_y": 481,
+          "lane_w": 720,
+          "lane_h": 405,
+          "track_x0": 20,
+          "track_x1": 700
+        }
+      },
+      "replay": {
+        "status": "retained",
+        "src": "media/2026-11-30-351f9371-v3.mp4",
+        "sha256": "02f9393fc5d5f9083ab6258d3bfea50437d1f23a9c50677ebf73ee3fe57adefb",
+        "bytes": 5030358,
+        "duration_s": 73.2,
+        "speed": 4
+      },
+      "replay_withheld": false
+    },
     {
       "schema": "kibble-rumble.public/1",
       "match_id": "2026-11-29",
@@ -2493,23 +2735,9 @@ window.KR_DATA = {
           "feeder": "Dan feeder"
         }
       ],
-      "video": {
-        "src": "media/2026-11-27-6b8e196a-v3.mp4",
-        "speed": 4,
-        "clock_t0": -8,
-        "layout": {
-          "tapo_y": 34,
-          "bar_y": 439,
-          "bar_h": 42,
-          "logi_y": 481,
-          "lane_w": 720,
-          "lane_h": 405,
-          "track_x0": 20,
-          "track_x1": 700
-        }
-      },
+      "video": null,
       "replay": {
-        "status": "retained",
+        "status": "aged",
         "src": "media/2026-11-27-6b8e196a-v3.mp4",
         "sha256": "367594e2eda2c62f29e647ecfb79c92d1f82b043e625a156020c28de10eada5f",
         "bytes": 6736494,
