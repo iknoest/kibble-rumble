@@ -207,23 +207,9 @@
       "feeder": "Sanbo feeder"
     }
   ],
-  "video": {
-    "src": "media/2026-11-30-351f9371-v3.mp4",
-    "speed": 4,
-    "clock_t0": 0,
-    "layout": {
-      "tapo_y": 34,
-      "bar_y": 439,
-      "bar_h": 42,
-      "logi_y": 481,
-      "lane_w": 720,
-      "lane_h": 405,
-      "track_x0": 20,
-      "track_x1": 700
-    }
-  },
+  "video": null,
   "replay": {
-    "status": "retained",
+    "status": "aged",
     "src": "media/2026-11-30-351f9371-v3.mp4",
     "sha256": "02f9393fc5d5f9083ab6258d3bfea50437d1f23a9c50677ebf73ee3fe57adefb",
     "bytes": 5030358,
