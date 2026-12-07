@@ -1,0 +1,230 @@
+{
+  "schema": "kibble-rumble.public/1",
+  "match_id": "2026-12-07",
+  "date": "2026-12-07",
+  "label": "MON 07 DEC 2026",
+  "dow": "MON",
+  "short": "07\u00b712",
+  "duration_s": 568,
+  "duration_str": "09:28",
+  "result": "DAN_WIN",
+  "winner": "dan",
+  "basis": "DEFENDED",
+  "rule": "SANBO NEVER ENTERED DAN'S BOWL AND DAN CLEARED HIS BREAKFAST.",
+  "bonus": null,
+  "stewards": "CLEAN",
+  "stewards_detail": "CLEAN MATCH",
+  "stewards_result": {
+    "label": "CLEAN MATCH",
+    "tone": "green",
+    "sub": "CLEAN MATCH"
+  },
+  "meal_finished": true,
+  "kibble": {
+    "start": 44,
+    "end": 0,
+    "consumed": 44,
+    "dan": 44,
+    "sanbo": 0
+  },
+  "dan": {
+    "kibble": 44,
+    "bowl_s": 237.16
+  },
+  "sanbo": {
+    "kibble": 0,
+    "bowl_s": 0.0,
+    "own_ate": false,
+    "own_line": "Sanbo own feeder"
+  },
+  "conflict": false,
+  "theft": "Not confirmed",
+  "tapo_status": "Finished",
+  "logitech_status": "Finished likely",
+  "sessions": [],
+  "window": {
+    "start": "00:00",
+    "end": "09:28",
+    "t0": 0,
+    "t1": 568,
+    "duration": "09:28"
+  },
+  "timeline": {
+    "t0": 0,
+    "t1": 568.0
+  },
+  "events": [
+    {
+      "t": -4,
+      "t_s": -4,
+      "time": "PRE-MATCH",
+      "rel_time": "PRE-MATCH",
+      "type": "cat_arrival",
+      "camera": "LOGITECH",
+      "cat": "Sanbo",
+      "confidence": 0.9,
+      "feeder": "Sanbo feeder",
+      "notes": "Sanbo arrived at Sanbo feeder"
+    },
+    {
+      "t": 0,
+      "t_s": 0,
+      "time": "T+00:00",
+      "rel_time": "T+00:00",
+      "type": "food_dispensed",
+      "camera": "TAPO",
+      "cat": "none",
+      "confidence": 1.0,
+      "feeder": "Dan feeder",
+      "notes": "Food dispensed (~44 kibble)"
+    },
+    {
+      "t": 0,
+      "t_s": 0,
+      "time": "T+00:00",
+      "rel_time": "T+00:00",
+      "type": "cat_arrival",
+      "camera": "TAPO",
+      "cat": "Dan",
+      "confidence": 0.95,
+      "feeder": "Dan feeder",
+      "notes": "Dan arrived at Dan feeder"
+    },
+    {
+      "t": 180,
+      "t_s": 180,
+      "time": "T+03:00",
+      "rel_time": "T+03:00",
+      "type": "meal_finish",
+      "camera": "TAPO",
+      "cat": "Dan",
+      "confidence": 1.0,
+      "feeder": "Dan feeder",
+      "notes": "Dan feeder meal finished"
+    },
+    {
+      "t": 290,
+      "t_s": 290,
+      "time": "T+04:50",
+      "rel_time": "T+04:50",
+      "type": "feeder_departure",
+      "camera": "LOGITECH",
+      "cat": "Sanbo",
+      "confidence": 0.9,
+      "feeder": "Sanbo feeder",
+      "notes": "Sanbo departed Sanbo feeder"
+    },
+    {
+      "t": 325,
+      "t_s": 325,
+      "time": "T+05:25",
+      "rel_time": "T+05:25",
+      "type": "return_to_feeder",
+      "camera": "LOGITECH",
+      "cat": "Sanbo",
+      "confidence": 0.8,
+      "feeder": "Sanbo feeder",
+      "notes": "\u21a9 Sanbo returned to Sanbo feeder"
+    },
+    {
+      "t": 568,
+      "t_s": 568,
+      "time": "T+09:28",
+      "rel_time": "T+09:28",
+      "type": "feeder_departure",
+      "camera": "LOGITECH",
+      "cat": "Sanbo",
+      "confidence": 0.8,
+      "feeder": "Sanbo feeder",
+      "notes": "Sanbo departed Sanbo feeder"
+    }
+  ],
+  "facts": {
+    "takeover_by_sanbo": false,
+    "takeover_by_dan": false,
+    "sanbo_ate_at_dan_feeder": false,
+    "dan_bowl_cleared": true,
+    "attribution_contested": false,
+    "theft_confirmed": false,
+    "event_log": true,
+    "sanbo_never_at_dan_feeder": true
+  },
+  "memories": [
+    {
+      "n": 1,
+      "kind": "dispensed",
+      "label": "KIBBLE DROP",
+      "title": "KIBBLE DROP",
+      "rel_time": "T+00:00",
+      "event_time": "T+00:00",
+      "t": 0,
+      "t_s": 0,
+      "cat": "none",
+      "feeder": "Dan feeder",
+      "src": "media/2026-12-07-memories-1-v3.jpg",
+      "event_type": "food_dispensed"
+    },
+    {
+      "n": 2,
+      "kind": "arrival",
+      "label": "DAN ARRIVES",
+      "title": "DAN ARRIVES",
+      "rel_time": "T+00:00",
+      "event_time": "T+00:00",
+      "t": 0,
+      "t_s": 0,
+      "cat": "Dan",
+      "feeder": "Dan feeder",
+      "src": "media/2026-12-07-memories-2-v3.jpg",
+      "event_type": "cat_arrival"
+    }
+  ],
+  "stills": [
+    {
+      "n": 1,
+      "kind": "dispensed",
+      "title": "KIBBLE DROP",
+      "src": "media/2026-12-07-memories-1-v3.jpg",
+      "event_type": "food_dispensed",
+      "event_time": "T+00:00",
+      "t": 0,
+      "cat": "none",
+      "feeder": "Dan feeder"
+    },
+    {
+      "n": 2,
+      "kind": "arrival",
+      "title": "DAN ARRIVES",
+      "src": "media/2026-12-07-memories-2-v3.jpg",
+      "event_type": "cat_arrival",
+      "event_time": "T+00:00",
+      "t": 0,
+      "cat": "Dan",
+      "feeder": "Dan feeder"
+    }
+  ],
+  "video": {
+    "src": "media/2026-12-07-b2ab124a-v3.mp4",
+    "speed": 4,
+    "clock_t0": -4,
+    "layout": {
+      "tapo_y": 34,
+      "bar_y": 439,
+      "bar_h": 42,
+      "logi_y": 481,
+      "lane_w": 720,
+      "lane_h": 405,
+      "track_x0": 20,
+      "track_x1": 700
+    }
+  },
+  "replay": {
+    "status": "retained",
+    "src": "media/2026-12-07-b2ab124a-v3.mp4",
+    "sha256": "798d2d54fe52bb628d8b2ef49bc5f70820a76b7babe800ce09e43964e23b1c3a",
+    "bytes": 7029689,
+    "duration_s": 142.0,
+    "speed": 4
+  },
+  "replay_withheld": false
+}
