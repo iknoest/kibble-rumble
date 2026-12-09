@@ -1,6 +1,6 @@
 {
   "schema": "kibble-rumble.public/1",
-  "published_on": "2026-12-08",
+  "published_on": "2026-12-09",
   "result_rule": "v10.4-household",
   "retention": {
     "policy": "curated-deck-3latest-4classics",
@@ -11,9 +11,9 @@
   },
   "featured_deck": {
     "latest": [
+      "2026-12-09",
       "2026-12-08",
-      "2026-12-07",
-      "2026-12-06"
+      "2026-12-07"
     ],
     "classics": [
       "2026-10-12",
@@ -30,9 +30,9 @@
       "2026-10-12"
     ],
     "all": [
+      "2026-12-09",
       "2026-12-08",
       "2026-12-07",
-      "2026-12-06",
       "2026-10-12",
       "2026-09-27",
       "2026-09-25",
@@ -42,9 +42,9 @@
   },
   "showcase": {
     "latest": [
+      "2026-12-09",
       "2026-12-08",
-      "2026-12-07",
-      "2026-12-06"
+      "2026-12-07"
     ],
     "classics": [
       "2026-10-12",
@@ -61,9 +61,9 @@
       "2026-10-12"
     ],
     "all": [
+      "2026-12-09",
       "2026-12-08",
       "2026-12-07",
-      "2026-12-06",
       "2026-10-12",
       "2026-09-27",
       "2026-09-25",
@@ -72,8 +72,44 @@
     "featured": "2026-12-08"
   },
   "featured": "2026-12-08",
-  "latest_match_id": "2026-12-08",
+  "latest_match_id": "2026-12-09",
   "matches": [
+    {
+      "match_id": "2026-12-09",
+      "date": "2026-12-09",
+      "label": "WED 09 DEC 2026",
+      "dow": "WED",
+      "duration_s": 615,
+      "duration_str": "10:15",
+      "result": "DAN_WIN",
+      "winner": "dan",
+      "basis": "DEFENDED",
+      "rule": "SANBO NEVER ENTERED DAN'S BOWL AND DAN CLEARED HIS BREAKFAST.",
+      "bonus": null,
+      "stewards": "CLEAN",
+      "stewards_detail": "CLEAN MATCH",
+      "kibble": {
+        "start": 43,
+        "end": 0,
+        "consumed": 43,
+        "dan": 43,
+        "sanbo": 0
+      },
+      "meal_finished": true,
+      "replay": {
+        "status": "retained",
+        "src": "media/2026-12-09-7e135e3f-v3.mp4",
+        "sha256": "f4f061d674cacd89e6147116342bb7d1dc28b992ae6d5a9dffa4fc824ddadb9f",
+        "bytes": 5753765,
+        "duration_s": 153.8,
+        "speed": 4
+      },
+      "featured_deck": true,
+      "featured_role": "latest",
+      "showcase": true,
+      "showcase_label": "LATEST",
+      "memories_count": 2
+    },
     {
       "match_id": "2026-12-08",
       "date": "2026-12-08",
@@ -176,10 +212,10 @@
         "duration_s": 170.0,
         "speed": 4
       },
-      "featured_deck": true,
-      "featured_role": "latest",
-      "showcase": true,
-      "showcase_label": "LATEST",
+      "featured_deck": false,
+      "featured_role": null,
+      "showcase": false,
+      "showcase_label": null,
       "memories_count": 2
     },
     {
@@ -241,7 +277,7 @@
       },
       "meal_finished": true,
       "replay": {
-        "status": "retained",
+        "status": "aged",
         "src": "media/2026-12-04-36b85653-v3.mp4",
         "sha256": "eff26f40bcf16d1dc5367c80cb92e0968a7ac3db72ab0389adf896f28b883d7f",
         "bytes": 4359186,
@@ -1121,38 +1157,6 @@
       "showcase": false,
       "showcase_label": null,
       "memories_count": 3
-    },
-    {
-      "match_id": "2026-11-08",
-      "date": "2026-11-08",
-      "label": "SUN 08 NOV 2026",
-      "dow": "SUN",
-      "duration_s": 340,
-      "duration_str": "05:40",
-      "result": "DAN_WIN",
-      "winner": "dan",
-      "basis": "DEFENDED",
-      "rule": "SANBO NEVER ENTERED DAN'S BOWL AND DAN CLEARED HIS BREAKFAST.",
-      "bonus": null,
-      "stewards": "CLEAN",
-      "stewards_detail": "CLEAN MATCH",
-      "kibble": {
-        "start": 42,
-        "end": 0,
-        "consumed": 42,
-        "dan": 42,
-        "sanbo": 0
-      },
-      "meal_finished": true,
-      "replay": {
-        "status": "withheld",
-        "withheld_reason": "SAFETY_CLEARANCE_ABSENT: No affirmative person-safety clearance record in report metadata"
-      },
-      "featured_deck": false,
-      "featured_role": null,
-      "showcase": false,
-      "showcase_label": null,
-      "memories_count": 0
     },
     {
       "match_id": "2026-10-12",
