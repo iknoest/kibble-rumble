@@ -1,6 +1,6 @@
 {
   "schema": "kibble-rumble.public/1",
-  "published_on": "2026-12-10",
+  "published_on": "2026-12-11",
   "result_rule": "v10.4-household",
   "retention": {
     "policy": "curated-deck-3latest-4classics",
@@ -11,9 +11,9 @@
   },
   "featured_deck": {
     "latest": [
+      "2026-12-11",
       "2026-12-10",
-      "2026-12-09",
-      "2026-12-08"
+      "2026-12-09"
     ],
     "classics": [
       "2026-10-12",
@@ -30,21 +30,21 @@
       "2026-10-12"
     ],
     "all": [
+      "2026-12-11",
       "2026-12-10",
       "2026-12-09",
-      "2026-12-08",
       "2026-10-12",
       "2026-09-27",
       "2026-09-25",
       "2026-09-20"
     ],
-    "featured": "2026-12-08"
+    "featured": "2026-09-27"
   },
   "showcase": {
     "latest": [
+      "2026-12-11",
       "2026-12-10",
-      "2026-12-09",
-      "2026-12-08"
+      "2026-12-09"
     ],
     "classics": [
       "2026-10-12",
@@ -61,19 +61,55 @@
       "2026-10-12"
     ],
     "all": [
+      "2026-12-11",
       "2026-12-10",
       "2026-12-09",
-      "2026-12-08",
       "2026-10-12",
       "2026-09-27",
       "2026-09-25",
       "2026-09-20"
     ],
-    "featured": "2026-12-08"
+    "featured": "2026-09-27"
   },
-  "featured": "2026-12-08",
-  "latest_match_id": "2026-12-10",
+  "featured": "2026-09-27",
+  "latest_match_id": "2026-12-11",
   "matches": [
+    {
+      "match_id": "2026-12-11",
+      "date": "2026-12-11",
+      "label": "FRI 11 DEC 2026",
+      "dow": "FRI",
+      "duration_s": 322,
+      "duration_str": "05:22",
+      "result": "DAN_WIN",
+      "winner": "dan",
+      "basis": "DEFENDED",
+      "rule": "SANBO NEVER ENTERED DAN'S BOWL AND DAN CLEARED HIS BREAKFAST.",
+      "bonus": null,
+      "stewards": "CLEAN",
+      "stewards_detail": "CLEAN MATCH",
+      "kibble": {
+        "start": 37,
+        "end": 0,
+        "consumed": 37,
+        "dan": 37,
+        "sanbo": 0
+      },
+      "meal_finished": true,
+      "replay": {
+        "status": "retained",
+        "src": "media/2026-12-11-2d0dfbca-v3.mp4",
+        "sha256": "3b602d89ceb4e8780a1b7418c6551a0d474e021de1e8efdbd96306b610fb444c",
+        "bytes": 5116209,
+        "duration_s": 80.5,
+        "speed": 4
+      },
+      "featured_deck": true,
+      "featured_role": "latest",
+      "showcase": true,
+      "showcase_label": "LATEST",
+      "memories_count": 2
+    },
     {
       "match_id": "2026-12-10",
       "date": "2026-12-10",
@@ -176,10 +212,10 @@
         "duration_s": 30.5,
         "speed": 4
       },
-      "featured_deck": true,
-      "featured_role": "latest",
-      "showcase": true,
-      "showcase_label": "LATEST",
+      "featured_deck": false,
+      "featured_role": null,
+      "showcase": false,
+      "showcase_label": null,
       "memories_count": 4
     },
     {
@@ -205,7 +241,7 @@
       },
       "meal_finished": true,
       "replay": {
-        "status": "retained",
+        "status": "aged",
         "src": "media/2026-12-07-b2ab124a-v3.mp4",
         "sha256": "798d2d54fe52bb628d8b2ef49bc5f70820a76b7babe800ce09e43964e23b1c3a",
         "bytes": 7029689,
@@ -1114,42 +1150,6 @@
         "sha256": "180fbfdf4906efde7f0bd793f37a65be3815117791ff916955e2d101a1399108",
         "bytes": 5277103,
         "duration_s": 73.5,
-        "speed": 4
-      },
-      "featured_deck": false,
-      "featured_role": null,
-      "showcase": false,
-      "showcase_label": null,
-      "memories_count": 2
-    },
-    {
-      "match_id": "2026-11-10",
-      "date": "2026-11-10",
-      "label": "TUE 10 NOV 2026",
-      "dow": "TUE",
-      "duration_s": 306,
-      "duration_str": "05:06",
-      "result": "DAN_WIN",
-      "winner": "dan",
-      "basis": "DEFENDED",
-      "rule": "SANBO NEVER ENTERED DAN'S BOWL AND DAN CLEARED HIS BREAKFAST.",
-      "bonus": null,
-      "stewards": "CLEAN",
-      "stewards_detail": "CLEAN MATCH",
-      "kibble": {
-        "start": 40,
-        "end": 0,
-        "consumed": 40,
-        "dan": 40,
-        "sanbo": 0
-      },
-      "meal_finished": true,
-      "replay": {
-        "status": "aged",
-        "src": "media/2026-11-10-b48088a3-v3.mp4",
-        "sha256": "824016e165b496f4eab8974b90b3085063df507c168b5f3f0b6aba8b51c82ab3",
-        "bytes": 5399902,
-        "duration_s": 76.5,
         "speed": 4
       },
       "featured_deck": false,
