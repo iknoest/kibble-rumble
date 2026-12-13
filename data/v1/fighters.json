@@ -1,6 +1,6 @@
 {
   "schema": "kibble-rumble.public/1",
-  "updated_on": "2026-12-12",
+  "updated_on": "2026-12-13",
   "fighters": {
     "dan": {
       "name": "Dan",
@@ -148,11 +148,11 @@
       "coat": "CALICO CAT",
       "role": "RAIDS DAN'S BOWL",
       "home_feeder": "LOGITECH",
-      "current_weight_kg": 4.0,
-      "weighed_date": "2026-11-02",
-      "previous_weight_kg": 3.5,
-      "previous_date": "2026-09-06",
-      "trend": "gaining",
+      "current_weight_kg": 3.9,
+      "weighed_date": "2026-12-13",
+      "previous_weight_kg": 4.0,
+      "previous_date": "2026-11-02",
+      "trend": "losing",
       "weight_history": [
         {
           "date": "2026-04-11",
@@ -185,6 +185,10 @@
         {
           "date": "2026-11-02",
           "weight_kg": 4.0
+        },
+        {
+          "date": "2026-12-13",
+          "weight_kg": 3.9
         }
       ],
       "weight_monthly": [
@@ -273,6 +277,18 @@
             {
               "date": "2026-11-02",
               "weight_kg": 4.0
+            }
+          ]
+        },
+        {
+          "month": "2026-12",
+          "label": "DEC",
+          "year": 2026,
+          "latest_kg": 3.9,
+          "records": [
+            {
+              "date": "2026-12-13",
+              "weight_kg": 3.9
             }
           ]
         }

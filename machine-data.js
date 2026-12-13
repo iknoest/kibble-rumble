@@ -1,14 +1,14 @@
 window.KR_DATA = {
   "schema": "kibble-rumble.public/1",
-  "published_on": "2026-12-12",
+  "published_on": "2026-12-13",
   "result_rule": "v10.4-household",
-  "latest": "2026-12-12",
-  "featured": "2026-09-27",
+  "latest": "2026-12-13",
+  "featured": "2026-12-13",
   "featured_deck": {
     "latest": [
+      "2026-12-13",
       "2026-12-12",
-      "2026-12-11",
-      "2026-12-10"
+      "2026-12-11"
     ],
     "classics": [
       "2026-10-12",
@@ -25,21 +25,21 @@ window.KR_DATA = {
       "2026-10-12"
     ],
     "all": [
+      "2026-12-13",
       "2026-12-12",
       "2026-12-11",
-      "2026-12-10",
       "2026-10-12",
       "2026-09-27",
       "2026-09-25",
       "2026-09-20"
     ],
-    "featured": "2026-09-27"
+    "featured": "2026-12-13"
   },
   "showcase": {
     "latest": [
+      "2026-12-13",
       "2026-12-12",
-      "2026-12-11",
-      "2026-12-10"
+      "2026-12-11"
     ],
     "classics": [
       "2026-10-12",
@@ -56,15 +56,15 @@ window.KR_DATA = {
       "2026-10-12"
     ],
     "all": [
+      "2026-12-13",
       "2026-12-12",
       "2026-12-11",
-      "2026-12-10",
       "2026-10-12",
       "2026-09-27",
       "2026-09-25",
       "2026-09-20"
     ],
-    "featured": "2026-09-27"
+    "featured": "2026-12-13"
   },
   "fighters": {
     "dan": {
@@ -213,11 +213,11 @@ window.KR_DATA = {
       "coat": "CALICO CAT",
       "role": "RAIDS DAN'S BOWL",
       "home_feeder": "LOGITECH",
-      "current_weight_kg": 4.0,
-      "weighed_date": "2026-11-02",
-      "previous_weight_kg": 3.5,
-      "previous_date": "2026-09-06",
-      "trend": "gaining",
+      "current_weight_kg": 3.9,
+      "weighed_date": "2026-12-13",
+      "previous_weight_kg": 4.0,
+      "previous_date": "2026-11-02",
+      "trend": "losing",
       "weight_history": [
         {
           "date": "2026-04-11",
@@ -250,6 +250,10 @@ window.KR_DATA = {
         {
           "date": "2026-11-02",
           "weight_kg": 4.0
+        },
+        {
+          "date": "2026-12-13",
+          "weight_kg": 3.9
         }
       ],
       "weight_monthly": [
@@ -340,6 +344,18 @@ window.KR_DATA = {
               "weight_kg": 4.0
             }
           ]
+        },
+        {
+          "month": "2026-12",
+          "label": "DEC",
+          "year": 2026,
+          "latest_kg": 3.9,
+          "records": [
+            {
+              "date": "2026-12-13",
+              "weight_kg": 3.9
+            }
+          ]
         }
       ]
     }
@@ -357,12 +373,12 @@ window.KR_DATA = {
       },
       "sanbo": {
         "dob": "2025-05-25",
-        "weight_kg": 4.0,
-        "weighed": "2026-11-02",
-        "previous_kg": 3.5,
-        "previous_date": "2026-09-06",
-        "trend": "gaining",
-        "measurements": 8
+        "weight_kg": 3.9,
+        "weighed": "2026-12-13",
+        "previous_kg": 4.0,
+        "previous_date": "2026-11-02",
+        "trend": "losing",
+        "measurements": 9
       }
     },
     "source": {
@@ -703,6 +719,42 @@ window.KR_DATA = {
   },
   "matches": [
     {
+      "match_id": "2026-12-13",
+      "date": "2026-12-13",
+      "label": "SUN 13 DEC 2026",
+      "dow": "SUN",
+      "duration_s": 363,
+      "duration_str": "06:03",
+      "result": "SANBO_WIN",
+      "winner": "sanbo",
+      "basis": "RAID SUCCESS",
+      "rule": "SANBO ENTERED DAN'S BOWL. HOUSE RULE: ENTERING DAN'S BOWL IS A SUCCESSFUL RAID.",
+      "bonus": null,
+      "stewards": "REVIEW",
+      "stewards_detail": "ATTRIBUTION CONTESTED",
+      "kibble": {
+        "start": 45,
+        "end": 0,
+        "consumed": 45,
+        "dan": 43,
+        "sanbo": 2
+      },
+      "meal_finished": true,
+      "replay": {
+        "status": "retained",
+        "src": "media/2026-12-13-82af0a6e-v3.mp4",
+        "sha256": "1dfe22d98aa1b4e89509c0179290741c39591499ef7fbef2b2673fec4e7eb08d",
+        "bytes": 4673679,
+        "duration_s": 90.8,
+        "speed": 4
+      },
+      "featured_deck": true,
+      "featured_role": "latest",
+      "showcase": true,
+      "showcase_label": "LATEST",
+      "memories_count": 3
+    },
+    {
       "match_id": "2026-12-12",
       "date": "2026-12-12",
       "label": "SAT 12 DEC 2026",
@@ -804,10 +856,10 @@ window.KR_DATA = {
         "duration_s": 97.0,
         "speed": 4
       },
-      "featured_deck": true,
-      "featured_role": "latest",
-      "showcase": true,
-      "showcase_label": "LATEST",
+      "featured_deck": false,
+      "featured_role": null,
+      "showcase": false,
+      "showcase_label": null,
       "memories_count": 3
     },
     {
@@ -1449,7 +1501,7 @@ window.KR_DATA = {
       },
       "meal_finished": true,
       "replay": {
-        "status": "retained",
+        "status": "aged",
         "src": "media/2026-11-22-016f36a4-v3.mp4",
         "sha256": "c9fff6e3b84e592cbac4d8d8e7c1872defc6dd685bc8fe1a0da93dfafaad1e74",
         "bytes": 2893195,
@@ -1751,42 +1803,6 @@ window.KR_DATA = {
       "memories_count": 2
     },
     {
-      "match_id": "2026-11-12",
-      "date": "2026-11-12",
-      "label": "THU 12 NOV 2026",
-      "dow": "THU",
-      "duration_s": 295,
-      "duration_str": "04:55",
-      "result": "DAN_WIN",
-      "winner": "dan",
-      "basis": "DEFENDED",
-      "rule": "SANBO NEVER ENTERED DAN'S BOWL AND DAN CLEARED HIS BREAKFAST.",
-      "bonus": null,
-      "stewards": "CLEAN",
-      "stewards_detail": "CLEAN MATCH",
-      "kibble": {
-        "start": 39,
-        "end": 0,
-        "consumed": 39,
-        "dan": 39,
-        "sanbo": 0
-      },
-      "meal_finished": true,
-      "replay": {
-        "status": "aged",
-        "src": "media/2026-11-12-1889ba27-v3.mp4",
-        "sha256": "3b0a94c1db89d7b5203c53199a1f986d01ba8177b45cb413d0a883a4fae06999",
-        "bytes": 5087098,
-        "duration_s": 73.8,
-        "speed": 4
-      },
-      "featured_deck": false,
-      "featured_role": null,
-      "showcase": false,
-      "showcase_label": null,
-      "memories_count": 2
-    },
-    {
       "match_id": "2026-10-12",
       "date": "2026-10-12",
       "label": "MON 12 OCT 2026",
@@ -1940,6 +1956,249 @@ window.KR_DATA = {
     }
   ],
   "days": [
+    {
+      "schema": "kibble-rumble.public/1",
+      "match_id": "2026-12-13",
+      "date": "2026-12-13",
+      "label": "SUN 13 DEC 2026",
+      "dow": "SUN",
+      "short": "13\u00b712",
+      "duration_s": 363,
+      "duration_str": "06:03",
+      "result": "SANBO_WIN",
+      "winner": "sanbo",
+      "basis": "RAID SUCCESS",
+      "rule": "SANBO ENTERED DAN'S BOWL. HOUSE RULE: ENTERING DAN'S BOWL IS A SUCCESSFUL RAID.",
+      "bonus": null,
+      "stewards": "REVIEW",
+      "stewards_detail": "ATTRIBUTION CONTESTED",
+      "stewards_result": {
+        "label": "STEWARDS REVIEW",
+        "tone": "amber",
+        "sub": "ATTRIBUTION CONTESTED"
+      },
+      "meal_finished": true,
+      "kibble": {
+        "start": 45,
+        "end": 0,
+        "consumed": 45,
+        "dan": 43,
+        "sanbo": 2
+      },
+      "dan": {
+        "kibble": 43,
+        "bowl_s": 214.76000000000002
+      },
+      "sanbo": {
+        "kibble": 2,
+        "bowl_s": 32.48,
+        "own_ate": false,
+        "own_line": "Sanbo own feeder"
+      },
+      "conflict": true,
+      "theft": "Not confirmed",
+      "tapo_status": "Finished",
+      "logitech_status": "Finished likely",
+      "sessions": [],
+      "window": {
+        "start": "00:00",
+        "end": "06:03",
+        "t0": 0,
+        "t1": 363,
+        "duration": "06:03"
+      },
+      "timeline": {
+        "t0": 0,
+        "t1": 363.0
+      },
+      "events": [
+        {
+          "t": -8,
+          "t_s": -8,
+          "time": "PRE-MATCH",
+          "rel_time": "PRE-MATCH",
+          "type": "cat_arrival",
+          "camera": "LOGITECH",
+          "cat": "Sanbo",
+          "confidence": 0.95,
+          "feeder": "Sanbo feeder",
+          "notes": "Sanbo arrived at Sanbo feeder"
+        },
+        {
+          "t": 0,
+          "t_s": 0,
+          "time": "T+00:00",
+          "rel_time": "T+00:00",
+          "type": "food_dispensed",
+          "camera": "TAPO",
+          "cat": "none",
+          "confidence": 1.0,
+          "feeder": "Dan feeder",
+          "notes": "Food dispensed (~45 kibble)"
+        },
+        {
+          "t": 1,
+          "t_s": 1,
+          "time": "T+00:01",
+          "rel_time": "T+00:01",
+          "type": "cat_arrival",
+          "camera": "TAPO",
+          "cat": "Dan",
+          "confidence": 0.95,
+          "feeder": "Dan feeder",
+          "notes": "Dan arrived at Dan feeder"
+        },
+        {
+          "t": 297,
+          "t_s": 297,
+          "time": "T+04:57",
+          "rel_time": "T+04:57",
+          "type": "feeder_departure",
+          "camera": "LOGITECH",
+          "cat": "Sanbo",
+          "confidence": 0.95,
+          "feeder": "Sanbo feeder",
+          "notes": "Sanbo departed Sanbo feeder"
+        },
+        {
+          "t": 303,
+          "t_s": 303,
+          "time": "T+05:03",
+          "rel_time": "T+05:03",
+          "type": "foreign_arrival",
+          "camera": "TAPO",
+          "cat": "Sanbo",
+          "confidence": 0.9,
+          "feeder": "Dan feeder",
+          "notes": "\u26a0\ufe0f Sanbo arrived at Dan feeder"
+        },
+        {
+          "t": 363,
+          "t_s": 363,
+          "time": "T+06:03",
+          "rel_time": "T+06:03",
+          "type": "meal_finish",
+          "camera": "TAPO",
+          "cat": "Sanbo",
+          "confidence": 1.0,
+          "feeder": "Dan feeder",
+          "notes": "Dan feeder meal finished"
+        }
+      ],
+      "facts": {
+        "takeover_by_sanbo": true,
+        "takeover_by_dan": false,
+        "sanbo_ate_at_dan_feeder": true,
+        "dan_bowl_cleared": true,
+        "attribution_contested": true,
+        "theft_confirmed": false,
+        "event_log": true,
+        "sanbo_never_at_dan_feeder": false
+      },
+      "memories": [
+        {
+          "n": 1,
+          "kind": "dispensed",
+          "label": "KIBBLE DROP",
+          "title": "KIBBLE DROP",
+          "rel_time": "T+00:00",
+          "event_time": "T+00:00",
+          "t": 0,
+          "t_s": 0,
+          "cat": "none",
+          "feeder": "Dan feeder",
+          "src": "media/2026-12-13-memories-1-v3.jpg",
+          "event_type": "food_dispensed"
+        },
+        {
+          "n": 2,
+          "kind": "arrival",
+          "label": "DAN ARRIVES",
+          "title": "DAN ARRIVES",
+          "rel_time": "T+00:01",
+          "event_time": "T+00:01",
+          "t": 1,
+          "t_s": 1,
+          "cat": "Dan",
+          "feeder": "Dan feeder",
+          "src": "media/2026-12-13-memories-2-v3.jpg",
+          "event_type": "cat_arrival"
+        },
+        {
+          "n": 3,
+          "kind": "foreign_arrival",
+          "label": "SANBO RAID",
+          "title": "SANBO RAID",
+          "rel_time": "T+05:03",
+          "event_time": "T+05:03",
+          "t": 303,
+          "t_s": 303,
+          "cat": "Sanbo",
+          "feeder": "Dan feeder",
+          "src": "media/2026-12-13-memories-3-v3.jpg",
+          "event_type": "foreign_arrival"
+        }
+      ],
+      "stills": [
+        {
+          "n": 1,
+          "kind": "dispensed",
+          "title": "KIBBLE DROP",
+          "src": "media/2026-12-13-memories-1-v3.jpg",
+          "event_type": "food_dispensed",
+          "event_time": "T+00:00",
+          "t": 0,
+          "cat": "none",
+          "feeder": "Dan feeder"
+        },
+        {
+          "n": 2,
+          "kind": "arrival",
+          "title": "DAN ARRIVES",
+          "src": "media/2026-12-13-memories-2-v3.jpg",
+          "event_type": "cat_arrival",
+          "event_time": "T+00:01",
+          "t": 1,
+          "cat": "Dan",
+          "feeder": "Dan feeder"
+        },
+        {
+          "n": 3,
+          "kind": "foreign_arrival",
+          "title": "SANBO RAID",
+          "src": "media/2026-12-13-memories-3-v3.jpg",
+          "event_type": "foreign_arrival",
+          "event_time": "T+05:03",
+          "t": 303,
+          "cat": "Sanbo",
+          "feeder": "Dan feeder"
+        }
+      ],
+      "video": {
+        "src": "media/2026-12-13-82af0a6e-v3.mp4",
+        "speed": 4,
+        "clock_t0": -8,
+        "layout": {
+          "tapo_y": 34,
+          "bar_y": 439,
+          "bar_h": 42,
+          "logi_y": 481,
+          "lane_w": 720,
+          "lane_h": 405,
+          "track_x0": 20,
+          "track_x1": 700
+        }
+      },
+      "replay": {
+        "status": "retained",
+        "src": "media/2026-12-13-82af0a6e-v3.mp4",
+        "sha256": "1dfe22d98aa1b4e89509c0179290741c39591499ef7fbef2b2673fec4e7eb08d",
+        "bytes": 4673679,
+        "duration_s": 90.8,
+        "speed": 4
+      },
+      "replay_withheld": false
+    },
     {
       "schema": "kibble-rumble.public/1",
       "match_id": "2026-12-12",
@@ -6486,23 +6745,9 @@ window.KR_DATA = {
           "feeder": "Sanbo feeder"
         }
       ],
-      "video": {
-        "src": "media/2026-11-22-016f36a4-v3.mp4",
-        "speed": 4,
-        "clock_t0": -6,
-        "layout": {
-          "tapo_y": 34,
-          "bar_y": 439,
-          "bar_h": 42,
-          "logi_y": 481,
-          "lane_w": 720,
-          "lane_h": 405,
-          "track_x0": 20,
-          "track_x1": 700
-        }
-      },
+      "video": null,
       "replay": {
-        "status": "retained",
+        "status": "aged",
         "src": "media/2026-11-22-016f36a4-v3.mp4",
         "sha256": "c9fff6e3b84e592cbac4d8d8e7c1872defc6dd685bc8fe1a0da93dfafaad1e74",
         "bytes": 2893195,
