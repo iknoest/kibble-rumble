@@ -179,23 +179,9 @@
       "feeder": "Dan feeder"
     }
   ],
-  "video": {
-    "src": "media/2026-12-16-0b2b7cc4-v3.mp4",
-    "speed": 4,
-    "clock_t0": 0,
-    "layout": {
-      "tapo_y": 34,
-      "bar_y": 439,
-      "bar_h": 42,
-      "logi_y": 481,
-      "lane_w": 720,
-      "lane_h": 405,
-      "track_x0": 20,
-      "track_x1": 700
-    }
-  },
+  "video": null,
   "replay": {
-    "status": "retained",
+    "status": "aged",
     "src": "media/2026-12-16-0b2b7cc4-v3.mp4",
     "sha256": "31b0b02447a08d7728fa6b37efa8726472a782e36c689c6f3a6264cc306b8578",
     "bytes": 4823069,
