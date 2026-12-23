@@ -1,6 +1,6 @@
 {
   "schema": "kibble-rumble.public/1",
-  "published_on": "2026-12-22",
+  "published_on": "2026-12-23",
   "result_rule": "v10.4-household",
   "retention": {
     "policy": "curated-deck-3latest-4classics",
@@ -11,9 +11,9 @@
   },
   "featured_deck": {
     "latest": [
+      "2026-12-23",
       "2026-12-22",
-      "2026-12-21",
-      "2026-12-20"
+      "2026-12-21"
     ],
     "classics": [
       "2026-10-12",
@@ -30,9 +30,9 @@
       "2026-10-12"
     ],
     "all": [
+      "2026-12-23",
       "2026-12-22",
       "2026-12-21",
-      "2026-12-20",
       "2026-10-12",
       "2026-09-27",
       "2026-09-25",
@@ -42,9 +42,9 @@
   },
   "showcase": {
     "latest": [
+      "2026-12-23",
       "2026-12-22",
-      "2026-12-21",
-      "2026-12-20"
+      "2026-12-21"
     ],
     "classics": [
       "2026-10-12",
@@ -61,9 +61,9 @@
       "2026-10-12"
     ],
     "all": [
+      "2026-12-23",
       "2026-12-22",
       "2026-12-21",
-      "2026-12-20",
       "2026-10-12",
       "2026-09-27",
       "2026-09-25",
@@ -72,8 +72,44 @@
     "featured": "2026-09-27"
   },
   "featured": "2026-09-27",
-  "latest_match_id": "2026-12-22",
+  "latest_match_id": "2026-12-23",
   "matches": [
+    {
+      "match_id": "2026-12-23",
+      "date": "2026-12-23",
+      "label": "WED 23 DEC 2026",
+      "dow": "WED",
+      "duration_s": 425,
+      "duration_str": "07:05",
+      "result": "DAN_WIN",
+      "winner": "dan",
+      "basis": "DEFENDED",
+      "rule": "SANBO NEVER ENTERED DAN'S BOWL AND DAN CLEARED HIS BREAKFAST.",
+      "bonus": null,
+      "stewards": "REVIEW",
+      "stewards_detail": "ATTRIBUTION CONTESTED",
+      "kibble": {
+        "start": 41,
+        "end": 0,
+        "consumed": 41,
+        "dan": 41,
+        "sanbo": 0
+      },
+      "meal_finished": true,
+      "replay": {
+        "status": "retained",
+        "src": "media/2026-12-23-724d4ab7-v3.mp4",
+        "sha256": "ccdf5a0ff42087023447d8e9b57b4d5a14dbcfe46164482fa73c05d38f3b8a49",
+        "bytes": 5606559,
+        "duration_s": 106.2,
+        "speed": 4
+      },
+      "featured_deck": true,
+      "featured_role": "latest",
+      "showcase": true,
+      "showcase_label": "LATEST",
+      "memories_count": 2
+    },
     {
       "match_id": "2026-12-22",
       "date": "2026-12-22",
@@ -169,17 +205,17 @@
       },
       "meal_finished": true,
       "replay": {
-        "status": "retained",
+        "status": "aged",
         "src": "media/2026-12-20-4457aee9-v3.mp4",
         "sha256": "39c80e326f1bf3f5881b36f6dcac2a428811c338edee2126923f8e2bf09629f9",
         "bytes": 5526320,
         "duration_s": 91.8,
         "speed": 4
       },
-      "featured_deck": true,
-      "featured_role": "latest",
-      "showcase": true,
-      "showcase_label": "LATEST",
+      "featured_deck": false,
+      "featured_role": null,
+      "showcase": false,
+      "showcase_label": null,
       "memories_count": 2
     },
     {
@@ -1049,42 +1085,6 @@
       "showcase": false,
       "showcase_label": null,
       "memories_count": 3
-    },
-    {
-      "match_id": "2026-11-22",
-      "date": "2026-11-22",
-      "label": "SUN 22 NOV 2026",
-      "dow": "SUN",
-      "duration_s": 174,
-      "duration_str": "02:54",
-      "result": "SANBO_WIN",
-      "winner": "sanbo",
-      "basis": "RAID SUCCESS",
-      "rule": "SANBO ENTERED DAN'S BOWL. HOUSE RULE: ENTERING DAN'S BOWL IS A SUCCESSFUL RAID.",
-      "bonus": null,
-      "stewards": "CLEAN",
-      "stewards_detail": "CLEAN MATCH",
-      "kibble": {
-        "start": 43,
-        "end": 0,
-        "consumed": 43,
-        "dan": 1,
-        "sanbo": 42
-      },
-      "meal_finished": true,
-      "replay": {
-        "status": "aged",
-        "src": "media/2026-11-22-016f36a4-v3.mp4",
-        "sha256": "c9fff6e3b84e592cbac4d8d8e7c1872defc6dd685bc8fe1a0da93dfafaad1e74",
-        "bytes": 2893195,
-        "duration_s": 43.5,
-        "speed": 4
-      },
-      "featured_deck": false,
-      "featured_role": null,
-      "showcase": false,
-      "showcase_label": null,
-      "memories_count": 4
     },
     {
       "match_id": "2026-10-12",
