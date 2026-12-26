@@ -1,6 +1,6 @@
 {
   "schema": "kibble-rumble.public/1",
-  "published_on": "2026-12-25",
+  "published_on": "2026-12-26",
   "result_rule": "v10.4-household",
   "retention": {
     "policy": "curated-deck-3latest-4classics",
@@ -11,9 +11,9 @@
   },
   "featured_deck": {
     "latest": [
+      "2026-12-26",
       "2026-12-25",
-      "2026-12-23",
-      "2026-12-22"
+      "2026-12-23"
     ],
     "classics": [
       "2026-10-12",
@@ -30,9 +30,9 @@
       "2026-10-12"
     ],
     "all": [
+      "2026-12-26",
       "2026-12-25",
       "2026-12-23",
-      "2026-12-22",
       "2026-10-12",
       "2026-09-27",
       "2026-09-25",
@@ -42,9 +42,9 @@
   },
   "showcase": {
     "latest": [
+      "2026-12-26",
       "2026-12-25",
-      "2026-12-23",
-      "2026-12-22"
+      "2026-12-23"
     ],
     "classics": [
       "2026-10-12",
@@ -61,9 +61,9 @@
       "2026-10-12"
     ],
     "all": [
+      "2026-12-26",
       "2026-12-25",
       "2026-12-23",
-      "2026-12-22",
       "2026-10-12",
       "2026-09-27",
       "2026-09-25",
@@ -72,8 +72,44 @@
     "featured": "2026-09-27"
   },
   "featured": "2026-09-27",
-  "latest_match_id": "2026-12-25",
+  "latest_match_id": "2026-12-26",
   "matches": [
+    {
+      "match_id": "2026-12-26",
+      "date": "2026-12-26",
+      "label": "SAT 26 DEC 2026",
+      "dow": "SAT",
+      "duration_s": 308,
+      "duration_str": "05:08",
+      "result": "DAN_WIN",
+      "winner": "dan",
+      "basis": "DEFENDED",
+      "rule": "SANBO NEVER ENTERED DAN'S BOWL AND DAN CLEARED HIS BREAKFAST.",
+      "bonus": null,
+      "stewards": "CLEAN",
+      "stewards_detail": "CLEAN MATCH",
+      "kibble": {
+        "start": 39,
+        "end": 0,
+        "consumed": 39,
+        "dan": 39,
+        "sanbo": 0
+      },
+      "meal_finished": true,
+      "replay": {
+        "status": "retained",
+        "src": "media/2026-12-26-6c91872c-v3.mp4",
+        "sha256": "1492a79a0ab80bb6d17cc9c3c29778e6c6a13f0949255907f22c6d01443a4093",
+        "bytes": 5165643,
+        "duration_s": 77.0,
+        "speed": 4
+      },
+      "featured_deck": true,
+      "featured_role": "latest",
+      "showcase": true,
+      "showcase_label": "LATEST",
+      "memories_count": 2
+    },
     {
       "match_id": "2026-12-25",
       "date": "2026-12-25",
@@ -205,17 +241,17 @@
       },
       "meal_finished": true,
       "replay": {
-        "status": "retained",
+        "status": "aged",
         "src": "media/2026-12-22-6481631c-v3.mp4",
         "sha256": "eda0e709c55bd3a237deb584409ca110791b5de67a651d3b7bd39c306bdcc5c6",
         "bytes": 5624609,
         "duration_s": 83.2,
         "speed": 4
       },
-      "featured_deck": true,
-      "featured_role": "latest",
-      "showcase": true,
-      "showcase_label": "LATEST",
+      "featured_deck": false,
+      "featured_role": null,
+      "showcase": false,
+      "showcase_label": null,
       "memories_count": 2
     },
     {
@@ -1042,42 +1078,6 @@
         "sha256": "a52ec72bd9a519c741c742bbd34735df602116aeee806f889b440f71ddd7b917",
         "bytes": 5467485,
         "duration_s": 67.0,
-        "speed": 4
-      },
-      "featured_deck": false,
-      "featured_role": null,
-      "showcase": false,
-      "showcase_label": null,
-      "memories_count": 2
-    },
-    {
-      "match_id": "2026-11-25",
-      "date": "2026-11-25",
-      "label": "WED 25 NOV 2026",
-      "dow": "WED",
-      "duration_s": 184,
-      "duration_str": "03:04",
-      "result": "DAN_WIN",
-      "winner": "dan",
-      "basis": "DEFENDED",
-      "rule": "SANBO NEVER ENTERED DAN'S BOWL AND DAN CLEARED HIS BREAKFAST.",
-      "bonus": null,
-      "stewards": "CLEAN",
-      "stewards_detail": "CLEAN MATCH",
-      "kibble": {
-        "start": 42,
-        "end": 0,
-        "consumed": 42,
-        "dan": 42,
-        "sanbo": 0
-      },
-      "meal_finished": true,
-      "replay": {
-        "status": "aged",
-        "src": "media/2026-11-25-6f4735f5-v3.mp4",
-        "sha256": "52f236071eb3e0e620dd27082d57ae40197e8fe9ed80ecc08122297205302422",
-        "bytes": 4276391,
-        "duration_s": 46.0,
         "speed": 4
       },
       "featured_deck": false,
